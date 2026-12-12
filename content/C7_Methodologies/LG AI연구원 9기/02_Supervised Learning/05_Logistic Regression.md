@@ -73,7 +73,7 @@ next:
 $$D(p|q) = \sum_x p(x)\log\frac{p(x)}{q(x)}$$
 
 ## 3. Logistic Regression의 학습
-> 세 가지 구성요소로 정리된다.
+> 세 가지 구성 요소로 정리된다.
 1. **데이터세트**(Dataset)
 	- 이진 라벨이 붙은 $(x^{(1)}, y^{(1)}), \dots, (x^{(n)}, y^{(n)})$
 

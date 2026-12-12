@@ -18,9 +18,9 @@ next:
 > [!summary] 핵심 요약
 > - **Cloud Insight**는 CPU·메모리·네트워크 등 **인프라 자원 지표**를 감시하고 Event Rule로 자동 대응(알림, [[02-3_Auto Scaling (NCP)|Auto Scaling]] 등)을 트리거한다.
 > - **WMS**는 별도 Agent 없이 URL·시나리오 기반으로 **사용자 관점의 웹 서비스 응답과 장애**를 관찰한다.
-> - 오픈소스 생태계에서는 **Exporter → Prometheus(수집·저장) → Grafana(시각화)** 조합이 대표적이다.
+> - 오픈 소스 생태계에서는 **Exporter → Prometheus(수집·저장) → Grafana(시각화)** 조합이 대표적이다.
 
-## 1. 모니터링의 두 관점: Cloud Insight vs WMS
+## 1. 모니터링의 두 관점: Cloud Insight vs. WMS
 인프라 자원이 정상이어도 웹 서버 프로세스가 중단되면 사용자는 서비스 장애를 겪는다.
 따라서 **자원 관점**(Cloud Insight)과 **서비스 응답 관점**(WMS)을 함께 모니터링한다.
 
@@ -61,7 +61,7 @@ sequenceDiagram
     wms-->>recipient: SMS 또는 이메일 알림 발송
 ```
 
-## 4. 오픈소스 모니터링 아키텍처
+## 4. 오픈 소스 모니터링 아키텍처
 클라우드 네이티브 환경에서는 **Prometheus**와 **Grafana** 조합이 널리 쓰인다.
 
 | 도구 | 역할 | 핵심 특징 |

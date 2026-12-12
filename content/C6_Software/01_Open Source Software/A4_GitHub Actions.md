@@ -17,7 +17,7 @@ next:
 	- 빌드, 테스트, 배포를 자동화하는 workflow 생성
 	- 다양한 운영 체제 지원(Linux, Windows, macOS)
 
-### 1.1. 핵심 구성요소
+### 1.1. 핵심 구성 요소
 **1) Workflows**
 - YAML 형식으로 작성
 - `.github/workflows` 디렉터리에 저장
@@ -96,7 +96,7 @@ jobs:
 ### 4.1. Uses Actions
 - **GitHub Marketplace**: `{owner}/{repo}@{ref}` 형식
 - **로컬 action**: `./.github/actions/hello-action`
-- **Docker Hub**: 공개 도커 이미지
+- **Docker Hub**: 공개 Docker 이미지
 
 ### 4.2. Artifacts (파일 공유)
 ```yml

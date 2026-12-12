@@ -61,8 +61,8 @@ flowchart TD
 	S6 --> S7_SIG
 ```
 
-읽기 파이프가 모두 닫혔을 때 쓰기 시도 -> SIGPIPE
-쓰기 파이프가 모두 닫혔을 때 읽기 시도 -> EOF
+읽기 파이프가 모두 닫혔을 때 쓰기 시도 → SIGPIPE
+쓰기 파이프가 모두 닫혔을 때 읽기 시도 → EOF
 
 **익명 파이프를 논블로킹 모드로 바꾸기** (`fcntl(fd, F_SETFL, flags | O_NONBLOCK);`)
 - 빈 파이프 읽기(-1 반환 후 전역 변수 errno에 EAGAIN 설정)나

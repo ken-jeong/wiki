@@ -35,7 +35,7 @@ flowchart LR
 | **접근 제어**(ACL) | 볼륨에 접근할 수 있는 서버와 권한(Read/Write 등)을 지정 |
 | **공유 원리** | 각 서버의 로컬 마운트 경로 이름이 다르더라도 **동일한 NAS 볼륨**을 마운트하면 같은 파일을 실시간으로 공유 |
 
-## 2. Linux NFS 마운트 구성요소
+## 2. Linux NFS 마운트 구성 요소
 ```sh
 # 1. NFS 클라이언트 유틸리티 및 RPC 서비스 준비
 yum install nfs-utils -y
@@ -45,7 +45,7 @@ systemctl enable --now rpcbind
 mount -t nfs -o vers=3 <NAS_IP>:/<볼륨명> <마운트_경로>
 ```
 
-## 3. Block Storage vs NAS 비교
+## 3. Block Storage vs. NAS 비교
 | 비교 항목 | [[01-3_블록 스토리지 (NCP Block Storage)\|Block Storage]] | NAS |
 | :--- | :--- | :--- |
 | **저장 방식** | 블록 단위 가상 디스크 | 파일 단위 네트워크 공유 스토리지 |

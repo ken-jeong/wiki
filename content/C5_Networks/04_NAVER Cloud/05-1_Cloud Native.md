@@ -18,7 +18,7 @@ next:
 ## 1. 클라우드 네이티브(Cloud Native)
 ### 1.1. 개념과 CNCF 5대 요소
 - **정의**: 클라우드 컴퓨팅의 장점(유연성, 확장성, 탄력성)을 최대한 활용하여 애플리케이션을 설계·개발·운영하는 방법론이다.
-- **CNCF 5대 핵심 요소**: **컨테이너**(Container), **서비스 메쉬**(Service Mesh), **MSA(Microservices Architecture)**, **불변 인프라**(Immutable Infrastructure), **선언형 API(Declarative API)**
+- **CNCF 5대 핵심 요소**: **컨테이너**(Container), **서비스 메쉬**(Service Mesh), **MSA(Microservices Architecture)**, **불변 인프라**(Immutable Infrastructure), **선언형 API**(Declarative API)
 
 ### 1.2. 핵심 아키텍처와 가상화 비교
 - **MSA (Microservices Architecture)**: 하나의 거대한 애플리케이션을 독립적으로 배포·확장 가능한 작은 기능 단위로 분해하여 구축하는 아키텍처이다.

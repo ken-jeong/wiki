@@ -23,7 +23,7 @@ AWS SDK와 CLI는 각각 **애플리케이션 코드**와 **터미널 명령줄*
 | 구분 | 지원 대상 |
 | :--- | :--- |
 | **일반 언어 / 런타임** | JavaScript, Node.js, Python, Java, PHP, .NET, Ruby, Go, C++ |
-| **프론트엔드 웹**(Web) | JavaScript, React, Angular, Vue, Next.js |
+| **프런트엔드 웹**(Web) | JavaScript, React, Angular, Vue, Next.js |
 | **모바일**(Mobile) | Android, iOS, React Native, Ionic, Flutter |
 
 ## 2. AWS CLI (Command Line Interface)
@@ -61,7 +61,7 @@ AWS SDK와 CLI는 각각 **애플리케이션 코드**와 **터미널 명령줄*
 | **Linux / macOS** | `~/.aws/config` 또는 `~/.aws/credentials` |
 | **Windows** | `%USERPROFILE%\.aws\config` 또는 `%USERPROFILE%\.aws\credentials` |
 
-### 4.3. 주요 구성요소
+### 4.3. 주요 구성 요소
 - **프로필**(Profile): 인증 세트를 구분하는 이름 (기본값: `[default]`)
 - **리전(`region`)**: 요청을 보낼 AWS 리전 (예: 서울 리전 `ap-northeast-2`)
 - **액세스 키 ID(`aws_access_key_id`)** 및 **비밀 액세스 키(`aws_secret_access_key`)**: IAM 사용자에 대해 발급된 인증 키 쌍

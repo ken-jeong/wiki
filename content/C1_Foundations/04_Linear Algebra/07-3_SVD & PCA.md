@@ -300,4 +300,4 @@ $$\frac{\sum_{j=1}^{m} \lambda_j}{\sum_{i=1}^{d} \lambda_i}$$
 - 이를 시각화한 것이 **스크리 플롯**(scree plot)으로, 고윳값이 급격히 꺾이는 지점(**elbow**)을 보고 차원 수를 결정한다.
 
 ## Python 실습
-- [[A3_NumPy 선형대수 실습#2.2. 특이값 분해 (SVD)|np.linalg.svd로 특이값 분해하기]]
+- [[A3_NumPy 선형대수 실습#2.2. 특이값 분해(SVD)|np.linalg.svd로 특이값 분해하기]]

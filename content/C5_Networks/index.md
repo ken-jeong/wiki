@@ -44,15 +44,15 @@ next:
 > - [[C5_Networks/02_Computer Networks/03-1_전송 계층 서비스, 다중화|03-1_전송 계층 서비스, 다중화]]
 > - [[C5_Networks/02_Computer Networks/03-2_UDP|03-2_UDP]]
 > - [[C5_Networks/02_Computer Networks/03-3_오류 제어|03-3_오류 제어]]
-> - [[03-4_TCP 및 흐름 제어|03-4_흐름 제어]]
-> - [[C5_Networks/02_Computer Networks/03-5_혼잡 제어|03-5_혼잡 제어]]
+> - [[03-4_TCP 흐름 제어|03-4_흐름 제어]]
+> - [[03-5_TCP 혼잡 제어|03-5_TCP 혼잡 제어]]
 > - [[C5_Networks/02_Computer Networks/04-1_네트워크 계층, 라우터 구조|04-1_네트워크 계층, 라우터 구조]]
 > - [[C5_Networks/02_Computer Networks/04-2_인터넷 프로토콜|04-2_인터넷 프로토콜]]
-> - [[04-3_데이터 평면|04-3_데이터 평면]]
+> - [[04-3_일반화된 포워딩, 미들박스, 인터넷 아키텍처|04-3_데이터 평면]]
 > - [[C5_Networks/02_Computer Networks/05-1_제어 평면, 링크 상태, 거리 벡터|05-1_제어 평면, 링크 상태, 거리 벡터]]
-> - [[C5_Networks/02_Computer Networks/05-2_AS와 OSPF, BGP|05-2_AS와 OSPF, BGP]]
+> - [[05-2_AS 라우팅 (OSPF, BGP)|05-2_AS 라우팅 (OSPF, BGP)]]
 > - [[C5_Networks/02_Computer Networks/05-3_SDN 제어 평면|05-3_SDN 제어 평면]]
-> - [[C5_Networks/02_Computer Networks/05-4_ICMP, SNMP|05-4_ICMP, SNMP]]
+> - [[05-4_ICMP 및 네트워크 관리|05-4_ICMP 및 네트워크 관리]]
 
 | 영역     | 서비스        | AWS                                      | NCP                                                   |
 | ------ | ---------- | ---------------------------------------- | ----------------------------------------------------- |

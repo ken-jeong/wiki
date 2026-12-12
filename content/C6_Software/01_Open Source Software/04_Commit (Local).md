@@ -12,32 +12,32 @@ next:
   - "[[05_Server (Remote)]]"
 ---
 ## 1. 코드의 변화
-- **코드 이력 관리**: 깃(Git)은 개발 중인 코드의 변경 이력을 관리하는 버전 관리 시스템
+- **코드 이력 관리**: Git은 개발 중인 코드의 변경 이력을 관리하는 버전 관리 시스템
 
 - **커밋**(Commit)
 	-  ‘~를 적어 두다’라는 의미와 유사하다.
-	- 깃에서 코드의 변경 사항을 기록하는 작업을 의미한다.
+	- Git에서 코드의 변경 사항을 기록하는 작업을 의미한다.
 	- 의미 있는 변경 작업들을 저장소에 기록하는 동작이다.
 
 - **버전 관리의 필요성**
 	- 개발 과정에서 코드는 수없이 수정된다. 변경 시점을 저장해두면 문제가 발생했을 때 특정 시점으로 되돌아갈 수 있다.
-	- 깃은 변경 내용과 시점 등의 이력을 커밋으로 기록하여 사용자가 쉽게 이전 시점으로 되돌아갈 수 있도록 돕는다.
+	- Git은 변경 내용과 시점 등의 이력을 커밋으로 기록하여 사용자가 쉽게 이전 시점으로 되돌아갈 수 있도록 돕는다.
 
 - **파일 관리 방식의 차이**
 	- **파일 복사**: 파일을 직접 복사하여 버전을 관리하면 중복되는 내용으로 인해 파일 용량이 커지고 관리할 파일이 많아지는 단점이 있다.
-	- **깃의 커밋**: 깃은 변경된 부분만 추출하여 저장(스냅샷)하므로 동일한 파일 이름으로 효율적인 관리가 가능하다.
+	- **Git의 커밋**: Git은 변경된 부분만 추출하여 저장(스냅샷)하므로 동일한 파일 이름으로 효율적인 관리가 가능하다.
 
 ![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIrN0JYKWKFj-HBhWgZTbZOqFlL4Fca8Qyre0-NuaFjG0pkA-UomEj5-l8SDz1DNpeowNQaUxAWfmdIhywxeC8PriHzvw6TZpsgJ0A1htO0JVUIO2MBV2MhPJy-J1OKMFq8Fr-/s1600/git-transport.png)
 
 ## 2. 새 파일 생성 및 감지
-- **새 파일 생성**: 작업 디렉터리(Working Directory)에 새로운 파일을 생성하면, 깃은 이를 감지한다.
-- **상태 확인**(`git status`): `git status` 명령어를 사용하면 깃의 현재 상태를 확인할 수 있다. 새로 생성된 파일은 추적되지 않은 파일(Untracked files)로 표시된다.
+- **새 파일 생성**: 작업 디렉터리(Working Directory)에 새로운 파일을 생성하면, Git은 이를 감지한다.
+- **상태 확인**(`git status`): `git status` 명령어를 사용하면 Git의 현재 상태를 확인할 수 있다. 새로 생성된 파일은 추적되지 않은 파일(Untracked files)로 표시된다.
 ```sh
 git status
 ```
 
-## 3. 깃에 새 파일 등록
-- **스테이지(Stage) 영역**: 깃은 커밋할 파일들을 등록하는 스테이지 영역을 가지고 있다. 워킹 디렉터리의 파일을 바로 커밋하는 것이 아니라, 스테이지에 등록된 파일만 커밋 대상이 된다.
+## 3. Git에 새 파일 등록
+- **스테이지(Stage) 영역**: Git은 커밋할 파일들을 등록하는 스테이지 영역을 가지고 있다. 워킹 디렉터리의 파일을 바로 커밋하는 것이 아니라, 스테이지에 등록된 파일만 커밋 대상이 된다.
 
 - **파일 등록**(`git add`): `git add` 명령어를 사용하여 워킹 디렉터리의 파일을 스테이지 영역에 등록(추가)한다. 이 과정을 통해 파일은 추적 가능한(Tracked) 상태로 변경된다.
 ```sh
@@ -50,7 +50,7 @@ git add . # 현재 디렉터리의 모든 변경 사항
 git rm --cached 파일이름
 ```
 
-- **파일 이름 변경**(`git mv`): `git mv 기존이름 새이름` 명령어를 사용하여 깃에서 추적 중인 파일의 이름을 변경할 수 있다.
+- **파일 이름 변경**(`git mv`): `git mv 기존이름 새이름` 명령어를 사용하여 Git에서 추적 중인 파일의 이름을 변경할 수 있다.
 ```sh
 git mv index.html home.html
 
@@ -70,7 +70,7 @@ git add home.html
 	- *최소한 한 번 이상 커밋을 해야만 HEAD가 생성 후 존재한다.*
 
 ### 4.2. Snapshot
-- **스냅샷**(Snapshot): 깃은 파일을 복사하는 대신, 변경된 부분을 스냅샷 형태로 저장하여 용량을 효율적으로 사용하고 버전 간의 차이를 빠르게 처리한다.
+- **스냅샷**(Snapshot): Git은 파일을 복사하는 대신, 변경된 부분을 스냅샷 형태로 저장하여 용량을 효율적으로 사용하고 버전 간의 차이를 빠르게 처리한다.
 
 - delta-based version control
 ![|500](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fc3jvxy%2FbtsIzopkm9p%2FAAAAAAAAAAAAAAAAAAAAAD8W13Y6zP7ioB26k-DefBsv9aHt9_n2R85Lm9XfhMmZ%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1761922799%26allow_ip%3D%26allow_referer%3D%26signature%3DqzgHfCy0yUmrrgqruPKwllYT93k%253D)
@@ -79,7 +79,7 @@ git add home.html
 ![|500](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fbq8vMn%2FbtsIyCohWTl%2FAAAAAAAAAAAAAAAAAAAAAAlxJR6GrQMhGI4wVHHa36xoHvK9zbxIu3ueqxp30P23%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1761922799%26allow_ip%3D%26allow_referer%3D%26signature%3D1bTk5%252Frll2YrKvynoXi9GOujVxE%253D)
 
 ### 4.3. Commit
-- 깃은 스테이지 영역의 변경된 내용을 기준으로 스냅샷을 만들어 커밋
+- Git은 스테이지 영역의 변경된 내용을 기준으로 스냅샷을 만들어 커밋
 - 워킹 디렉터리가 깨끗하게 정리되어 있지 않으면 커밋 명령어를 수행할 수 없다.
 	- 수정된 내용이 스테이지 영역으로 등록되지 않으면 커밋을 할 수 없다.
 	- 커밋을 하려면 스테이지 영역에 새로운 변경 내용이 있어야 한다.
@@ -147,13 +147,13 @@ git diff HEAD # 워킹 디렉터리와 마지막 커밋(HEAD) 간의 차이를 �
 git commit -v # diff 내용을 추가하여 커밋
 ```
 
-- *cf. 유닉스 계열의 운영 체제의 diff 명령어*
+- *cf. UNIX 계열의 운영 체제의 diff 명령어*
 ```sh
 diff -u # unified context
 ```
 
 ## 11. 정리
-- **커밋의 중요성**: 커밋은 깃에서 소스 코드를 관리하는 첫 단계이자 핵심 기능이다.
+- **커밋의 중요성**: 커밋은 Git에서 소스 코드를 관리하는 첫 단계이자 핵심 기능이다.
 - **좋은 커밋 습관**: 너무 많은 코드를 한 번에 수정하고 커밋하기보다는, 작은 기능 단위로 나누어 자주 커밋하는 것이 좋다. 이렇게 하면 변경 사항을 검토하기 쉽고 오류를 빠르게 찾을 수 있다.
 
 ## Dev.
@@ -161,7 +161,7 @@ diff -u # unified context
 |    운영 체제     |                  줄바꿈 문자 조합                  | ASCII 코드 |
 | :---------: | :-----------------------------------------: | :------: |
 | **Windows** | **CR**(Carriage Return) + **LF**(Line Feed) |  13 10   |
-|  **Unix**   |           **CR**(Carriage Return)           |    13    |
+|  **UNIX**   |           **CR**(Carriage Return)           |    13    |
 |  **macOS**  |              **LF**(Line Feed)              |    10    |
 
 ### cf. Commit Options

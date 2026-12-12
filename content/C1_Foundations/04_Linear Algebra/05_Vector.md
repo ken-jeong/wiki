@@ -207,4 +207,4 @@ next:
 	- $cosα=\frac{d_1}{|\vec{d}|},\ cosβ=\frac{d_2}{|\vec{d}|},\ cosγ=\frac{d_3}{|\vec{d}|}$
 
 ## Python 실습
-- [[A3_NumPy 선형대수 실습#5. 노름 (norm) (p.176)|NumPy/SciPy로 노름 계산하기]]
+- [[A3_NumPy 선형대수 실습#5. 노름(norm)|NumPy/SciPy로 노름 계산하기]]

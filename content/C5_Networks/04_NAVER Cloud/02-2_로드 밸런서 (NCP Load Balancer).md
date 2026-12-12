@@ -42,7 +42,7 @@ next:
 > 로드 밸런서가 항상 CPU 사용률이 가장 낮은 서버를 자동으로 선택하는 것은 아니며,
 > 실제 분산은 설정된 알고리즘(순서·연결 수·IP 해시)에 따라 결정된다.
 
-## 3. 핵심 구성요소와 트래픽 흐름
+## 3. 핵심 구성 요소와 트래픽 흐름
 ```mermaid
 flowchart TB
     client["클라이언트"] -->|"HTTP 80"| alb["Public LB Subnet: ALB Listener"]
@@ -55,7 +55,7 @@ flowchart TB
     alb -.->|"Health Check"| s3
 ```
 
-| 구성요소 | 핵심 역할 |
+| 구성 요소 | 핵심 역할 |
 | :--- | :--- |
 | **Load Balancer** | 클라이언트 요청의 단일 진입점. 전용 LB Subnet에 배치되며 Public/Private 네트워크 선택 가능 |
 | **Listener** | 외부 요청을 수신하는 입구(프로토콜 및 포트 지정, 예: `HTTP / 80`) |

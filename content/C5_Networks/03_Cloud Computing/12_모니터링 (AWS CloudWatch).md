@@ -51,7 +51,7 @@ CloudWatch의 4가지 주요 기능
 | **이벤트 모니터링 및 자동 대응**(Events & Automated Responses) | AWS 리소스에서 발생하는 이벤트를 감지해 사전 정의된 자동화 작업을 트리거   | EC2 시작/중지 감지, Lambda 호출, EC2 상태 변경, Auto Scaling 그룹(ASG) 크기 조정 |
 
 ## 3. CloudWatch 알람(Alarm) 구조와 동작 원리
-### 3.1. 알람 구성요소
+### 3.1. 알람 구성 요소
 1. **지표(Metric) 및 통계**
 	- 감시할 대상 지표(예: `CPUUtilization`)와 집계 방식(예: 평균) 지정
 

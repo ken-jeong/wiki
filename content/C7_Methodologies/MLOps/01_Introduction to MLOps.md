@@ -66,7 +66,7 @@ next:
 
 ### 3.6. 효과적인 기술 소통
 - **효과적인 기술 소통**
-	- AutoML
+	- AutoML ^AutoML
 
 ## 4. MLOps 욕구 단계 이론
 - DevOps
@@ -174,17 +174,17 @@ jobs:
 - AWS QuickSight
 
 ### 4.4. 플랫폼 자동화
-- AWS S3 Data Lake -> AWS 세이지메이커
-- GCP -> Google AI 플랫폼
-- Azure -> Azure ML Studio
-- K8s -> Kubeflow
+- AWS S3 Data Lake → AWS 세이지메이커
+- GCP → Google AI 플랫폼
+- Azure → Azure ML Studio
+- K8s → Kubeflow
 
 ### 4.5. MLOps
 - 모델 학습과 재학습
-- -> 배포 + 버저닝
-- -> 추적용 로그와 아티팩트
-- -> 모니터링
-- -> 모델 학습과 재학습
+- → 배포 + 버저닝
+- → 추적용 로그와 아티팩트
+- → 모니터링
+- → 모델 학습과 재학습
 
 ## 5. 마치며
 - MLOps의 재료

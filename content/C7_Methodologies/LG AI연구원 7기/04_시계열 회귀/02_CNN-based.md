@@ -22,7 +22,7 @@ next:
 	- **Hyperparameters**: Filter 크기 및 개수, 이동 간격(Stride), 테두리 채움(Padding)
 
 ## 2. 시계열 데이터에의 적용(1-D Convolution)
-- **2-D Conv vs 1-D Conv**
+- **2-D Conv vs. 1-D Conv**
 	- 이미지는 가로/세로 픽셀 간의 공간적 연관성(Spatial Correlation)이 중요하여 2-D Conv를 사용
 	- ==시계열 데이터는 변수(Feature) 간의 순서가 공간적 의미를 갖지 않으므로, **시간 축으로만 움직이는 1-D Convolution**이 적합하다.==
 	- 필터의 세로 크기는 변수의 개수($D$)와 동일하게 설정하여 한 번에 모든 변수를 고려한다.

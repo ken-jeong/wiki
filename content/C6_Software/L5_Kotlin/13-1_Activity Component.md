@@ -148,10 +148,10 @@ requestLauncher.launch(intent)
 - 결과 전달 방식은 `startActivityForResult()`와 동일
 
 ### 1.4. 결과 반환
-1. **메인 -> 서브 호출**
+1. **메인 → 서브 호출**
 	- `startActivityForResult(intent, RequestCode)`
 
-2. **서브 -> 메인 결과 반환**
+2. **서브 → 메인 결과 반환**
 	1. 인텐트에 결과 데이터를 `putExtra`로 담은 후,
 	2. ==setResult(RESULT_OK, intent)== 호출
 		- 결과를 이전 액티비티에 전달할 수 있도록 인텐트에 데이터를 삽입
@@ -264,7 +264,7 @@ startActivity(intent)
 |     상태      |                                 설명                                 |
 | :---------: | :----------------------------------------------------------------: |
 | **활성(실행)**  |                      화면 출력 중 + 사용자 이벤트 처리 가능                       |
-|  **일시 정지**  | 화면 출력 중 + 사용자 이벤트 처리 **불가**<br>포커스 및 상호작용 X (예: 투명한 액티비티가 위에 뜬 경우) |
+|  **일시 정지**  | 화면 출력 중 + 사용자 이벤트 처리 **불가**<br>포커스 및 상호 작용 X (예: 투명한 액티비티가 위에 뜬 경우) |
 | **비활성(중지)** |                     화면에 **출력되지 않는** 상태 (종료 X)                      |
 
 ### 2.2. 생명 주기 콜백 메서드
@@ -303,8 +303,8 @@ stateDiagram-v2
 
 ### 2.3. 액티비티 상태 저장(Bundle)
 - **화면 회전**
-	- onCreate() -> onStart -> ==on**Restore**InstranceState()== -> onResume()
-	- onPause() -> onStop() -> ==on**Save**InstanceState()== -> onDestroy()
+	- onCreate() → onStart → ==on**Restore**InstranceState()== → onResume()
+	- onPause() → onStop() → ==on**Save**InstanceState()== → onDestroy()
 
 - 화면을 회전하는 등 기기 구성이 변경되면
 	- 액티비티는 완전히 종료(`onDestroy`)되었다가 다시 생성(`onCreate`)되며,
@@ -359,7 +359,7 @@ override fun onRestoreInstanceState(savedInstanceState: Bundle) {
 - **데이터 통신**
 	- 백그라운드 스레드에서는 UI 화면을 직접 변경할 수 없다.
 	- 따라서 무거운 연산은 `Default`나 `IO`에서 수행하고,
-	- 그 결과값을 `Channel` 등을 통해 메인 스레드로 안전하게 전달(`send()`, `consumeEach()`)하여 화면을 업데이트해야 한다.
+	- 그 결괏값을 `Channel` 등을 통해 메인 스레드로 안전하게 전달(`send()`, `consumeEach()`)하여 화면을 업데이트해야 한다.
 
 
 ### 3.3. 코루틴 사용 예시

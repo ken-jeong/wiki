@@ -50,7 +50,7 @@ next:
 	- Matrix A가 symmetric한 경우에는 Spectral Theorem에 의해서 모든 Eigenvalue들이 Real Number가 되고, Eigenvector들이 서로 수직하게 된다.
 
 ### 2.3. 특이값 분해
-> [[07-3_SVD & PCA#1. 특이값 분해 (SVD)|특이값 분해 (SVD)]]
+> [[07-3_SVD & PCA#1. SVD|특이값 분해 (SVD)]]
 
 - **스토리라인**
 	- 고윳값 분해(Eigendecomposition)은 대칭행렬에만 적용

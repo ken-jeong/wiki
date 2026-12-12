@@ -24,7 +24,7 @@ next:
 ### 1.1. Cloud DB 스펙 비교표
 | DBMS | 유형 | 기본 스토리지 | 추가 단위 | 최대 용량 | 읽기 분산(Replica) | 백업 보관 | 기본 포트 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **MySQL** | 오픈소스 RDBMS | 10 GB | 10 GB | 6,000 GB | 최대 10개 | 30일 | `3306` |
+| **MySQL** | 오픈 소스 RDBMS | 10 GB | 10 GB | 6,000 GB | 최대 10개 | 30일 | `3306` |
 | **MSSQL** | 상용 RDBMS | 100 GB | 10 GB | 2,000 GB | 최대 5개 | 30일 | - |
 | **PostgreSQL** | ORDBMS | 10 GB | 10 GB | 6,000 GB | 최대 5개 | 30일 | `5432` |
 | **MongoDB** | 문서 지향 NoSQL | 50 GB | 10 GB | 2,000 GB | - | - | - |
@@ -32,7 +32,7 @@ next:
 
 ### 1.2. DBMS별 핵심 특징
 #### (1) MySQL
-- 대표적인 **오픈소스 관계형 DBMS(RDBMS)**이다.
+- 대표적인 **오픈 소스 관계형 DBMS**(RDBMS)이다.
 - **고가용성 & 확장**: Active/Standby 마스터를 서로 다른 Zone에 배치하는 **멀티 존**(Multi-Zone) 구성과 장애 시 자동 전환(**Failover**), 마스터 1대당 **최대 10개의 읽기 슬레이브**(Replica) 및 자동 백업을 지원한다.
 
 #### (2) Microsoft SQL Server (MSSQL)
@@ -40,7 +40,7 @@ next:
 - 주 DB 장애 시 **미러(Mirror) DB**로 자동 Failover하며, 멀티 존 구성과 **최대 5개의 읽기 전용 슬레이브**를 지원한다.
 
 #### (3) PostgreSQL
-- 객체 지향 개념을 결합한 **객체-관계형 DBMS(ORDBMS)**이다.
+- 객체 지향 개념을 결합한 **객체-관계형 DBMS**(ORDBMS)이다.
 - Primary 장애 시 Secondary로 자동 Failover하며, Primary당 **최대 5대의 Read Replica**를 지원한다.
 - **트랜잭션의 ACID 4대 특성**을 엄격히 보장한다.
 
@@ -78,8 +78,8 @@ flowchart TB
     alb -->|"HTTP 80"| web
 ```
 
-### 2.2. 운영 경로: Bastion vs NAT Gateway
-사설망 서버의 **인바운드 관리 접속**과 **아웃바운드 외부 통신**은 서로 다른 구성요소를 사용한다.
+### 2.2. 운영 경로: Bastion vs. NAT Gateway
+사설망 서버의 **인바운드 관리 접속**과 **아웃바운드 외부 통신**은 서로 다른 구성 요소를 사용한다.
 
 ```mermaid
 flowchart TB

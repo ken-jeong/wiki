@@ -75,7 +75,7 @@ next:
 - 커널이 프로세스에게 전송하거나, 프로세스 간에 `kill()` 시스템 콜 등을 이용해 서로 전송 가능
 
 **정의 위치 및 개수**
-- `<signal.h>`에 정의되며, 리눅스 기준 최대 64개 존재
+- `<signal.h>`에 정의되며, Linux 기준 최대 64개 존재
 
 ### 2.2. 시그널에 의한 프로세스 종료 유형
 **정상 종료**(Normal termination)
@@ -86,7 +86,7 @@ next:
 - `SIGABRT`, `SIGBUS`, `SIGSEGV`, `SIGQUIT`, `SIGILL`, `SIGTRAP`, `SIGSYS`, `SIGXCPU`, `SIGXFSZ`, `SIGFPE`
 - `abort()` 호출 시 `SIGABRT`가 발생하며 **core dump**를 생성해 디버깅에 활용
 
-## 3. 리눅스 시그널의 종류
+## 3. Linux 시그널의 종류
 > [!important] `SIGKILL`과 `SIGSTOP`
 > 무시하거나 포착할 수 없다.
 
@@ -146,7 +146,7 @@ next:
 ### 3.8. 입출력 관리
 | 시그널                | 발생 원인 / 용도             | 기본 동작(Default) |
 | :----------------- | :--------------------- | :-------------- |
-| `SIGWINCH`         | 윈도우 크기 변경 (X11 등에서 사용) | 무시              |
+| `SIGWINCH`         | 윈도 크기 변경 (X11 등에서 사용) | 무시              |
 | `SIGIO`, `SIGPOLL` | 입출력 가능한 데이터 존재         | 종료              |
 | `SIGURG`           | 소켓에 긴급(urgent) 데이터 도착  | 무시              |
 

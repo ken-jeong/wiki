@@ -46,7 +46,7 @@ flowchart LR
 | **Sub Account** | 메인(루트) 계정 하위에 생성하는 보조 계정으로, 직무별 권한과 보안 책임을 분리 |
 | **Group** | 동일한 직무·역할을 수행하는 여러 Sub Account를 묶어 권한(Policy)을 일괄 관리하는 단위 |
 | **RBAC** (Role-Based Access Control) | 역할(Role) 기반으로 리소스 접근 권한을 체계적으로 제어하는 접근 통제 모델 |
-| **Policy vs Role** | **Policy**는 서브 계정·그룹에 부여하는 권한 규칙인 반면, **Role**은 계정뿐 아니라 **Server·Service 등 리소스 자체**에도 권한을 부여할 수 있는 자격 증명 |
+| **Policy vs. Role** | **Policy**는 서브 계정·그룹에 부여하는 권한 규칙인 반면, **Role**은 계정뿐 아니라 **Server·Service 등 리소스 자체**에도 권한을 부여할 수 있는 자격 증명 |
 
 ## 3. 접근 유형 및 보안 강화 수단
 ### 3.1. 접근 유형

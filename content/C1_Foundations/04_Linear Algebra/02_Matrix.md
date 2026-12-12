@@ -85,9 +85,9 @@ a_{m1}& a_{m2}& \cdots& a_{mn}
 - 행렬의 **거듭제곱**
 	- $A^{O} = I$
 	1. $A^m=±E$가 되는 $m$값 찾기 (단, $E$는 단위행렬)
-	2. 케일리-헤밀턴 정리를 이용한 행렬의 차수 줄이기
+	2. 케일리-해밀턴 정리를 이용한 행렬의 차수 줄이기
 		- $A^2-tr(A)A+|A|E=O$ (단, $E$는 단위행렬, $O$는 영행렬)
-		- *케일리-헤밀턴 정리의 역은 성립하지 않는다.*
+		- *케일리-해밀턴 정리의 역은 성립하지 않는다.*
 	3. 독특한 성분배열을 가진 행렬의 거듭제곱
 		- $A = \begin{pmatrix}a&0\\0&b\end{pmatrix}$일 때, $A^n = \begin{pmatrix}a^n&0\\0&b^n\end{pmatrix}$이다.
 		- $A = \begin{pmatrix}1&a\\0&1\end{pmatrix}$일 때, $A^n = \begin{pmatrix}1&na\\0&1\end{pmatrix}$이다.

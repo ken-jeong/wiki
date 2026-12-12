@@ -12,8 +12,8 @@ next:
   - "[[06_Docker]]"
 ---
 > [!summary] 핵심 요약
-> - **쿠버네티스**(Kubernetes)는 여러 노드에 분산된 대규모 컨테이너의 배포·확장·장애 복구·네트워킹을 자동화하는 컨테이너 오케스트레이션 플랫폼이다.
-> - K8s는 **Control Plane(관리)**과 **Worker Node(실행)**로 나뉘며, 네이버 클라우드에서는 관리형 서비스인 **NKS(Ncloud Kubernetes Service)**를 제공한다.
+> - **Kubernetes**는 여러 노드에 분산된 대규모 컨테이너의 배포·확장·장애 복구·네트워킹을 자동화하는 컨테이너 오케스트레이션 플랫폼이다.
+> - K8s는 **Control Plane(관리)**과 **Worker Node(실행)**로 나뉘며, NAVER Cloud에서는 관리형 서비스인 **NKS(Ncloud Kubernetes Service)**를 제공한다.
 > - Private Subnet 환경에서는 `ncp-iam-authenticator`와 `kubectl`로 클러스터를 제어하고, CSI 기반 **PV/PVC**와 **Cluster Autoscaler**로 영구 스토리지와 자동 확장을 운영한다.
 
 ## 1. Kubernetes 개념과 아키텍처
@@ -24,9 +24,9 @@ next:
 | 분류 | 핵심 내용 |
 | :--- | :--- |
 | **6대 주요 기능** | • **서비스 디스커버리 & 로드 밸런싱**: 컨테이너 간 통신과 트래픽 분산<br>• **자동 롤아웃 / 롤백**: 무중단 업데이트 및 문제 시 이전 버전 복구<br>• **자가 치유**(Self-healing): 비정상 컨테이너 자동 재시작·교체<br>• **자동 빈 패킹**(Bin-packing): 노드 자원에 맞춰 컨테이너 최적 배치<br>• **스토리지 오케스트레이션**: 로컬·클라우드 스토리지 자동 마운트<br>• **시크릿 및 구성 관리**: 민감 정보(Secret)와 설정(ConfigMap) 분리 관리 |
-| **5대 핵심 원칙** | 선언적 구성, 분산된 기능 단위(Object), 중앙 제어, 동적 그룹화, API 기반 상호작용 |
+| **5대 핵심 원칙** | 선언적 구성, 분산된 기능 단위(Object), 중앙 제어, 동적 그룹화, API 기반 상호 작용 |
 
-### 1.2. 아키텍처 구성요소
+### 1.2. 아키텍처 구성 요소
 **Control Plane은 클러스터 전체를 관리하는 영역**,
 **Worker Node는 실제 애플리케이션(Pod)을 실행하는 영역**이다.
 
@@ -53,7 +53,7 @@ flowchart TB
     pod --- storage[("Persistent Storage")]
 ```
 
-| 영역 | 구성요소 | 핵심 역할 |
+| 영역 | 구성 요소 | 핵심 역할 |
 | :--- | :--- | :--- |
 | **Control Plane** | `kube-apiserver` | 클러스터의 모든 요청이 거치는 API 중심 통로 |
 | **Control Plane** | `kube-scheduler` | 새로 생성된 Pod를 어느 Worker Node에 배치할지 결정 |

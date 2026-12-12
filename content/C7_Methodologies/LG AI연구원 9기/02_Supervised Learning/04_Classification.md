@@ -114,4 +114,4 @@ next:
 	- C가 작으면 일반 샘플에 집중
 
 ## cf. Kernel
-- [[07_Classification#cf. 분류 모델의 커널 트릭]]
+- [[07_Classification#6.2. 분류 모델의 커널 트릭]]

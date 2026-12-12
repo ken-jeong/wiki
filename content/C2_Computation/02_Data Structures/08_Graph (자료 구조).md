@@ -15,8 +15,8 @@ next:
 2. 그래프의 표현: [[08_Graph (자료 구조)]]
 3. Graph Algorithms
 	- **Graph Traversal Algorithms**
-		- [[07_Elementary Graph Algorithms#2.1. 너비 우선 탐색 (BFS, Breadth-First Search)|BFS (Breadth-First Search)]], 인접 리스트 $O(V+E)$
-		- [[07_Elementary Graph Algorithms#2.2. 깊이 우선 탐색 (DFS, Depth-First Search)|DFS (Depth-First Search)]], 인접 리스트 $O(V+E)$
+		- [[07_Elementary Graph Algorithms#2.1. 너비 우선 탐색(Breadth-First Search, BFS)|BFS (Breadth-First Search)]], 인접 리스트 $O(V+E)$
+		- [[07_Elementary Graph Algorithms#2.2. 깊이 우선 탐색(Depth-First Search, DFS)|DFS (Depth-First Search)]], 인접 리스트 $O(V+E)$
 	- **MST Algorithms**
 		- [[08_MST Algorithms#2.1. Kruskal's Algorithm|Kruskal's Algorithm]], $O(E\lg{E})$
 		- [[08_MST Algorithms#2.2. Prim's Algorithm|Prim's Algorithm]], 우선순위 큐 $O(E\lg{V})$

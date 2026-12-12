@@ -9,11 +9,10 @@ date: 2025-11-29
 prev:
   - "[[06_Docker]]"
 next:
-  - "[[A1_IT infrastructure]]"
 ---
 > [!summary] 핵심 요약
-> - **API**는 소프트웨어 간 상호작용 인터페이스이며, 현대 웹·클라우드 AI 서비스는 주로 HTTP와 JSON 기반의 **REST API**로 제공된다.
-> - 네이버 클라우드는 음성·시각 지능(**CLOVA Dubbing · Voice · Speech · OCR**)과 인공 신경망 번역(**Papago Text · Website · Image Translation**)을 API 형태로 제공한다.
+> - **API**는 소프트웨어 간 상호 작용 인터페이스이며, 현대 웹·클라우드 AI 서비스는 주로 HTTP와 JSON 기반의 **REST API**로 제공된다.
+> - NAVER Cloud는 음성·시각 지능(**CLOVA Dubbing · Voice · Speech · OCR**)과 인공 신경망 번역(**Papago Text · Website · Image Translation**)을 API 형태로 제공한다.
 
 ## 1. API와 REST API 이론
 ### 1.1. API 정의 및 주요 유형 비교
@@ -29,7 +28,7 @@ next:
 - **기반 프로토콜**: HTTP
 - **주요 HTTP 메서드**: `GET`(조회), `POST`(생성), `PUT`(수정), `DELETE`(삭제)
 - **데이터 포맷**: 주로 **JSON** (JavaScript Object Notation)
-- **핵심 구성요소**
+- **핵심 구성 요소**
 	- **리소스**(Resource): API가 다루는 데이터나 서비스 대상
 	- **엔드포인트**(Endpoint): 특정 리소스에 접근하기 위한 고유 URL 경로
 
@@ -66,7 +65,7 @@ next:
 | 서비스 | 핵심 기능 | 주요 특징 |
 | :--- | :--- | :--- |
 | **Text Translation** | 문장·텍스트 인공 신경망 번역 | 언어 자동 감지, 높임말 옵션, **용어집**(Glossary) 적용 |
-| **Website Translation** | 웹페이지 HTML 구조를 유지하며 내용 번역 | 태그 구조를 보존하면서 텍스트 노드만 번역 |
+| **Website Translation** | 웹 페이지 HTML 구조를 유지하며 내용 번역 | 태그 구조를 보존하면서 텍스트 노드만 번역 |
 | **Image Translation** | 이미지 속 텍스트를 인식·번역 | • **Image to Text**: 이미지 내 텍스트 추출 후 번역문 반환<br>• **Image to Image (AR 번역)**: 원본 이미지의 텍스트를 번역문으로 시각 대체 |
 
 ## 3. AI API 연동 시 주요 데이터 · 프로토콜 개념

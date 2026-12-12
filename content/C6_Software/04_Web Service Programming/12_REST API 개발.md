@@ -13,13 +13,13 @@ next:
 ---
 ## 요약
 ### 1. REST
-**REST 구성요소**
+**REST 구성 요소**
 - **자원**: URI
 - **행위**: HTTP 메서드 (GET 조회, POST 생성, PUT/PATCH 수정, DELETE 삭제 등)
 - **표현**: JSON 등
 
 ### 2. JAX-RS
-**JAX-RS** (RESTful 웹 서비스를 위한 자바 API)
+**JAX-RS** (RESTful 웹 서비스를 위한 Java API)
 - 애너테이션 기반의 선언적 프로그래밍을 제공한다.
 - **구현체**: Jersey (`import jakarta.ws.rs.*`)
 
@@ -85,7 +85,7 @@ next:
 3. **JSON의 부상과 RESTful의 재조명**
 	- 경량이며 확장성이 뛰어난 **JSON**(JavaScript Object Notation)이 주목받았다.
 		- 자체적으로 JavaScript 객체 구조를 가져 웹 브라우저에서 즉시 이해하고 처리 가능
-	- JSON과 함께 RESTful 개념이 본격 적용되면서, 웹 브라우저·스마트폰 앱 등 다양한 클라이언트에 데이터를 공급하는 **프론트엔드 중심 개발**로 발전했다.
+	- JSON과 함께 RESTful 개념이 본격 적용되면서, 웹 브라우저·스마트폰 앱 등 다양한 클라이언트에 데이터를 공급하는 **프런트엔드 중심 개발**로 발전했다.
 
 ### 1.3. REST API 설계 원칙
 1. **동사 대신 명사 사용**
@@ -124,12 +124,12 @@ next:
 ## 2. JAX-RS
 ### 2.1. 개념 및 등장 배경
 **JAX-RS (Java API for RESTful Web Services)**
-- REST 원칙에 기반한 개발 메커니즘을 제공하는 **자바 표준 API**로,
+- REST 원칙에 기반한 개발 메커니즘을 제공하는 **Java 표준 API**로,
 - 서비스 측 REST 애플리케이션 개발을 단순화하는 인터페이스와 Java 애너테이션(`jakarta.ws.rs.*`)의 집합체이다.
 
 **등장 배경**
 - REST 서비스는 다양한 HTTP 메서드와 URI 요청을 처리해야 한다.
-- 서블릿만으로도 구현은 가능하지만, 여러 URI 요청을 구조적이고 손쉽게 처리하기 위해 자바 표준 규격인 JAX-RS가 만들어졌다.
+- 서블릿만으로도 구현은 가능하지만, 여러 URI 요청을 구조적이고 손쉽게 처리하기 위해 Java 표준 규격인 JAX-RS가 만들어졌다.
 
 ### 2.2. HTTP 메서드와 CRUD 매핑
 | HTTP 메서드 | 의미 | SQL 대응 | 예시 (뉴스 서비스) |
@@ -166,7 +166,7 @@ public class RestConfig extends Application {
 ```
 
 2. **API 클래스 구현**
-	- 서블릿과 달리 **별도의 클래스 상속 없이 일반 자바 클래스**로 작성
+	- 서블릿과 달리 **별도의 클래스 상속 없이 일반 Java 클래스**로 작성
 	- 특정 HTTP 메서드 + 특정 URI 요청에 동작할 메서드를 정의하고, 요청 파라미터를 처리해 원하는 형식으로 결과를 반환
 
 ```java
@@ -185,7 +185,7 @@ public class RestApiExample {
 }
 ```
 
-3. **REST API 클래스 구현의 4가지 핵심 구성요소**
+3. **REST API 클래스 구현의 4가지 핵심 구성 요소**
 	- **메서드**: 처리할 HTTP 메서드 지정 (`@GET`, `@POST`, `@PUT`, `@PATCH`, `@DELETE`)
 	- **요청 경로**: 동작할 URI 지정 (`@Path`)
 	- **콘텐트 타입**(MIME): 응답 데이터 형식(`@Produces`) 및 요청 수신 데이터 형식(`@Consumes`) 지정 (Text, HTML, JSON, XML 등)
@@ -244,7 +244,7 @@ public class NewsApiService {
 1. HTTP 프로토콜에 따라 서버와 통신
 2. 수신한 JSON 메시지를 프로그램에서 사용할 수 있는 객체로 변환
 
-### 3.2. 자바에서의 REST 클라이언트 구현 방식
+### 3.2. Java에서의 REST 클라이언트 구현 방식
 **기본 라이브러리 (`URLConnection` / `HttpURLConnection`)**
 - 별도 의존성 없이 사용 가능하지만 코드가 길어지고 처리 과정이 복잡하다.
 

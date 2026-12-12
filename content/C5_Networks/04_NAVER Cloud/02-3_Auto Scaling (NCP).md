@@ -21,7 +21,7 @@ next:
 > - `내 서버 이미지 + Init Script → Launch Configuration → Auto Scaling Group → Target Group` 구조로 연결되며, 동적 확장은 [[02-1_모니터링 (NCP Cloud Insight)|Cloud Insight]] Event Rule과 연동해 동작한다.
 
 ## 1. 확장(Scaling) 이론
-### 1.1. 수평 확장 vs 수직 확장
+### 1.1. 수평 확장 vs. 수직 확장
 | 방식 | 변경 대상 | 확장 | 축소 |
 | :--- | :--- | :--- | :--- |
 | **수평 확장**(Horizontal) | 서버 **대수** | **Scale Out**: 서버 추가 | **Scale In**: 서버 감소 |
@@ -34,8 +34,8 @@ next:
 | **동적 확장**(Dynamic Scaling) | CPU 사용률 등 모니터링 지표의 임계치 | 부하 변화에 실시간으로 자동 대응 |
 | **시간대 · 일정 기반 조정** | 미리 정해 둔 시간·일정(예약 스케줄) | 이벤트·출근 시간 등 예측 가능한 트래픽 패턴에 적합 |
 
-## 2. Auto Scaling 구성요소와 의존 관계
-Auto Scaling으로 동일한 환경의 서버를 자동 생성하고 서비스에 투입하려면 아래 네 가지 구성요소가 순서대로 연결된다.
+## 2. Auto Scaling 구성 요소와 의존 관계
+Auto Scaling으로 동일한 환경의 서버를 자동 생성하고 서비스에 투입하려면 아래 네 가지 구성 요소가 순서대로 연결된다.
 
 ```mermaid
 flowchart LR
@@ -49,7 +49,7 @@ flowchart LR
     instances --> targets["ALB Target Group 자동 등록"]
 ```
 
-| 구성요소 | 역할 |
+| 구성 요소 | 역할 |
 | :--- | :--- |
 | **내 서버 이미지** | 웹 서버·패키지 등이 설치된 기존 서버의 상태를 복제해 둔 기반 이미지 |
 | **Init Script** | 새 서버가 부팅될 때 자동으로 실행되는 초기화 셸 스크립트 (시간대 설정, 서비스 재시작, 초기 파일 생성 등) |
@@ -68,7 +68,7 @@ flowchart LR
 | **헬스 체크 보류 기간** | 신규 서버가 부팅되고 초기화(Init Script 등)를 마칠 때까지 헬스 체크 실패 판정을 유예하는 시간 |
 | **헬스 체크 유형** | 서버 정상 여부를 판단할 기준 (서버 자체 상태 또는 **로드 밸런서 Health Check**) |
 
-> [!important] 쿨다운 vs 헬스 체크 보류 기간
+> [!important] 쿨다운 vs. 헬스 체크 보류 기간
 > 두 설정 모두 시간(예: 300초)으로 지정하지만 목적이 다르다. **쿨다운**은 과도한 반복 확장을 방지하고, **헬스 체크 보류 기간**은 갓 생성된 서버가 준비되기 전에 비정상으로 오판·교체되는 것을 방지한다.
 
 ## 4. Dynamic Auto Scaling 동작 흐름
@@ -91,7 +91,7 @@ flowchart TD
 ## 5. 핵심 구분 및 주의 사항
 - **Scale Out과 Scale In 정책은 별개**: 확장(Scale Out) 정책만 설정해 둔 상태에서는 부하가 줄어들어도 서버가 자동으로 축소(Scale In)되지 않는다. 자동 축소에는 별도의 축소 조건과 정책이 필요하다.
 
-- **ASG 서버 수 vs Target Group 수**: Target Group에는 ASG가 관리하는 서버 외에 수동 등록한 기존 서버가 함께 포함될 수 있으므로, ASG 대수와 Target Group의 전체 Target 수는 구분해 파악해야 한다.
+- **ASG 서버 수 vs. Target Group 수**: Target Group에는 ASG가 관리하는 서버 외에 수동 등록한 기존 서버가 함께 포함될 수 있으므로, ASG 대수와 Target Group의 전체 Target 수는 구분해 파악해야 한다.
 
 - **서버 생성 ≠ 즉시 서비스 투입**: 새 서버가 실제 요청을 처리하려면 `서버 생성 → Init Script 완료 → Target Group 등록 → Health Check 정상` 단계를 모두 통과해야 한다.
 

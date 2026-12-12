@@ -15,7 +15,7 @@ next:
 - **jQuery**
 	- JavaScript 코드를 더 적은 양으로 작성할 수 있게 해주는 라이브러리
 	- 2006년 존 레식(John Resig)이 발표
-	- MIT 라이선스 하에 배포되는 오픈소스 소프트웨어
+	- MIT 라이선스 하에 배포되는 오픈 소스 소프트웨어
 
 - **사용법**
 	- `jquery.com`에서 직접 파일을 다운로드하여 사용
@@ -197,7 +197,7 @@ $(selector).action();
 - **AJAX(Asynchronous JavaScript and XML)**
 	- JavaScript와 XML, JSON을 이용한 비동기적 정보 교환 기법
 	- 브라우저의 XMLHttpRequest 객체 또는 Fetch 를 이용하여 비동기적으로 업데이트
-	- 웹페이지를 리로드(reload) 하지 않고 일부 또는 전체 데이터를 갱신하는 방식
+	- 웹 페이지를 리로드(reload) 하지 않고 일부 또는 전체 데이터를 갱신하는 방식
 	- 빠르고 동적인 대화형 웹 페이지를 만드는 데 유용
 
 - **동작 원리**

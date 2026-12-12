@@ -11,7 +11,7 @@ next:
 ---
 # C4_Systems
 
-> [!note]- Intro to Unix
+> [!note]- Intro to UNIX
 > - [[C4_Systems/01_Intro to Unix/01_유닉스 개요 및 기본 사용법|01_유닉스 개요 및 기본 사용법]]
 > - [[C4_Systems/01_Intro to Unix/02_디렉터리 다루기|02_디렉터리 다루기]]
 > - [[C4_Systems/01_Intro to Unix/03_파일 다루기|03_파일 다루기]]
@@ -53,7 +53,7 @@ next:
 > - [[C4_Systems/03_Operating Systems/09_Uniprocessor Scheduling|09_Uniprocessor Scheduling]]
 
 > [!note]- Embedded Systems
-> 임베디드 리눅스 개발 환경, 부트로더·커널·루트 파일 시스템, 디바이스 드라이버와 응용 개발
+> 임베디드 Linux 개발 환경, 부트로더·커널·루트 파일 시스템, 디바이스 드라이버와 응용 개발
 > - [[C4_Systems/04_Embedded Systems/01_임베디드 리눅스|01_임베디드 리눅스]]
 > - [[C4_Systems/04_Embedded Systems/02_개발 환경|02_개발 환경]]
 > - [[C4_Systems/04_Embedded Systems/03-1_부트로더|03-1_부트로더]]
@@ -63,11 +63,10 @@ next:
 > - [[C4_Systems/04_Embedded Systems/05-2_BusyBox|05-2_BusyBox]]
 > - [[C4_Systems/04_Embedded Systems/06-1_하드웨어 장치|06-1_하드웨어 장치]]
 > - [[06-2_블록 장치, 파일 시스템, 플래시 저장소|06-2_블록 장치, 파일 시스템, 플래시 저장소]]
-> - [[C4_Systems/04_Embedded Systems/07_사용자 공간 라이브러리와 응용|07_사용자 공간 라이브러리와 응용]]
-> - [[C4_Systems/04_Embedded Systems/08_임베디드 리눅스 빌드 시스템|08_임베디드 리눅스 빌드 시스템]]
+> - [[07_라이브러리와 응용|07_라이브러리와 응용]]
+> - [[08_리눅스 빌드 시스템|08_리눅스 빌드 시스템]]
 > - [[09_타깃 보드 응용|09_타깃 보드 응용]]
-> - [[10_센서 응용 개발|10_센서 응용 개발]]
-> - [[C4_Systems/04_Embedded Systems/11_Qt 응용 개발|11_Qt 응용 개발]]
+> - [[10_파이썬 응용 개발|10_센서 응용 개발]]
 
 ![Embedded Linux](https://img.shields.io/badge/Embedded_Linux-FCC624?logo=linux&logoColor=black) ![QEMU](https://img.shields.io/badge/QEMU-FF6600?logo=qemu&logoColor=white)
 

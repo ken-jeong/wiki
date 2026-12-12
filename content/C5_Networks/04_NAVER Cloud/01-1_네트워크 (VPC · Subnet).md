@@ -17,7 +17,7 @@ next:
 > - **Private Subnet**의 서버는 외부에서 직접 접속할 수 없으므로, Public 서버(Bastion)를 경유해 접근한다.
 
 ## 1. VPC와 Subnet
-### 1.1. 핵심 구성요소
+### 1.1. 핵심 구성 요소
 | 개념 | 역할 |
 | :--- | :--- |
 | **VPC** (Virtual Private Cloud) | 클라우드 내에 생성하는 고객 전용의 논리적으로 격리된 사설 네트워크 |
@@ -67,7 +67,7 @@ flowchart TB
 > LB용·NAT용 서브넷은 해당 리소스가 배치될 네트워크 공간을 미리 확보하는 역할이며,
 > 서브넷 생성만으로 로드 밸런서나 NAT Gateway가 자동 생성되는 것은 아니다.
 
-## 2. 네트워크 접근 제어: Stateful vs Stateless
+## 2. 네트워크 접근 제어: Stateful vs. Stateless
 방화벽이 연결 상태(세션)를 기억하는지 여부에 따라 **Stateful**과 **Stateless**로 구분한다.
 
 | 구분 | 상태 저장(Stateful) | 상태 비저장(Stateless) |

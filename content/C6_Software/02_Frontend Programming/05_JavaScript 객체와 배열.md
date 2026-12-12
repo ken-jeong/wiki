@@ -138,7 +138,7 @@ for (let prop in user) {
 	- 모든 객체는 숨겨진 **프로토타입** 속성을 가지며, 이를 통해 다른 객체(프로토타입)를 참조한다.
 	- 생성자 함수의 `prototype` 객체를 통해 상속을 구현한다.
 
-- **`prototype` vs `__proto__`**
+- **`prototype` vs. `__proto__`**
 	- `prototype`: 함수 객체가 가진, 자신의 프로토타입 객체를 가리키는 링크
 	- `__proto__`: 객체 간의 상속 관계를 표현하는 링크
 	- `new Point()`로 만든 모든 객체(p1, p2)는 같은 `Point.prototype`을 참조한다.

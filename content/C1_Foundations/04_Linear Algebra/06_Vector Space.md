@@ -112,7 +112,7 @@ a_{m1}& a_{m2}& \cdots& a_{mn}\end{pmatrix}$$
 #### (1) row space
 - 행렬 A의 모든 **행벡터들이 span**하는 Rⁿ의 부분공간 → 행을 벡터로 보고 span한 공간
 
-- 행렬과 벡터의 곱 -> row space의 관점에서 바라보기 → $R(A)$, $Range(A)$
+- 행렬과 벡터의 곱 → row space의 관점에서 바라보기 → $R(A)$, $Range(A)$
 	- 행렬 곱 AB의 각 행은 B의 행 벡터의 선형결합이다.
 
 $$x^TA=\begin{bmatrix}
@@ -124,7 +124,7 @@ a^T_1\\ a^T_2\\ a^T_3\end{bmatrix}
 #### (2) column space
 - 행렬 A의 모든 **열벡터들이 span**하는 Rᵐ의 부분공간 → 열을 벡터로 보고 span한 공간
 
-- 행렬과 벡터의 곱 -> column space의 관점에서 바라보기 → $C(A)$, $Range(A)$
+- 행렬과 벡터의 곱 → column space의 관점에서 바라보기 → $C(A)$, $Range(A)$
 	- 행렬 곱 AB의 각 열은 A의 열 벡터의 선형결합이다.
 $$Ax=\begin{bmatrix}
 a_1& a_2& a_3\end{bmatrix}

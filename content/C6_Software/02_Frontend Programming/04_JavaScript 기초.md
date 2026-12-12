@@ -52,14 +52,14 @@ next:
 ### 1.4. 확장 기술
 - *jQuery*
 	- JavaScript 라이브러리이며 클라이언트 스크립트를 단순화 할 수 있도록 설계
-	- 점차적으로 프론트엔드 프레임워크(가상 돔 활용으로 성능 향상)의 등장으로 필요성 저하
+	- 점차적으로 프런트엔드 프레임워크(가상 돔 활용으로 성능 향상)의 등장으로 필요성 저하
 
 - *JSON*(JavaScript Object Notation)
 	- 속성-값 쌍으로 이루어진 데이터 오브젝트를 전달하기 위한 개방형 표준 포맷
 	- 브라우저/서버 통신(AJAX)을 위해, 넓게는 XML을 대체하는 주요 데이터 포맷
 
 - *React.js, Vue.js, Angular.js*
-	- 프론트엔드 프레임워크
+	- 프런트엔드 프레임워크
 	- 현재 가장 인기 있는 반응형 프레임워크
 
 - *Node.js 기반*: Express.js, Next.js, NestJS(TypeScript)
@@ -199,7 +199,7 @@ console.log(typeof x);
 		- 참조를 통해 메모리 공간의 실제 객체 속성/요소를 직접 변경
 	- 종류: ==객체(Object), 배열, 함수==
 
-- *객체*: 사물의 속성과 동작을 묶어서 표현 → [[05_JavaScript 객체와 배열#1. JavaScript 객체 (Objects)]]
+- *객체*: 사물의 속성과 동작을 묶어서 표현 → [[05_JavaScript 객체와 배열#1. JavaScript 객체(Objects)]]
 ```js
 let myCar = { model: "bmw", color: "red", hp: 100 }; // 객체 리터럴
 console.log(myCar.model);

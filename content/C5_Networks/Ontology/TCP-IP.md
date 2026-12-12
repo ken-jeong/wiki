@@ -14,6 +14,7 @@ prev:
   - "[[OSI 7계층 모델]]"
 same:
 next:
+  - "[[IoT]]"
 down:
   - "[[HTTP]]"
   - "[[DNS]]"
@@ -119,8 +120,8 @@ UDP를 사용하는 프로토콜(포트 번호)
 
 **이더넷 기준 상위 프로토콜**(EtherType)
 - **IPv4**(`0x0800`)
-- ARP(`0x0806`): IP 주소 -> MAC 주소
-- RARP(`0x8035`): MAC 주소 -> IP 주소
+- ARP(`0x0806`): IP 주소 → MAC 주소
+- RARP(`0x8035`): MAC 주소 → IP 주소
 - **IPv6**(`0x86DD`)
 
 ### L2. 데이터 링크 계층(Data Link Layer)

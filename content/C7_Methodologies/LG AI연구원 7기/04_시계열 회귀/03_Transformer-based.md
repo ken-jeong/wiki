@@ -35,8 +35,8 @@ next:
 	- 데이터의 내재된 표현(Representation)을 학습하는 과정
 	- 마스킹은 랜덤이 아닌 기하 분포를 따르는 세그먼트 단위 마스킹(Markov Chain 기반)이 효과적
 
-2. **파인튜닝 (지도 학습)**
-	- Pre-training된 모델에 Output Layer(Linear Layer)를 추가하여 실제 풀고자 하는 문제(회귀, 분류 등)에 맞게 파인튜닝
+2. **미세 조정 (지도 학습)**
+	- Pre-training된 모델에 Output Layer(Linear Layer)를 추가하여 실제 풀고자 하는 문제(회귀, 분류 등)에 맞게 미세 조정
 
 ## 4. 성능 및 결론
 - TST(Pre-trained) 모델은 레이블이 적은 상황(Semi-supervised)에서도 지도 학습(Supervised)만 수행한 모델보다 훨씬 우수한 성능을 보인다.

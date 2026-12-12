@@ -105,7 +105,7 @@ next:
 	- $g_\theta(x^{(i)}) = \begin{bmatrix} Pr(y^{(i)}=-1) \ Pr(y^{(i)}=1) \end{bmatrix}$ (각 클래스에 속할 확률)
 
 - **Soft Guess를 위한 함수**
-	- **Sigmoid**: 결과값을 0~1 사이 확률로 변환 (보통 이진 분류용)
+	- **Sigmoid**: 결괏값을 0~1 사이 확률로 변환 (보통 이진 분류용)
 	- **Softmax**: 여러 클래스에 대해 **확률의 합이 1이 되도록** 변환 (보통 다중 분류용)
 
 - cf. 결정 경계(decision boundary)에
@@ -183,7 +183,7 @@ $$p(y=i \mid x)
 - $\text{softmax}(\mathbf{z}) = \left[\dfrac{7.389}{11.212},\ \dfrac{2.718}{11.212},\ \dfrac{1.105}{11.212}\right] \approx [0.659,\ 0.242,\ 0.099]$
 
 #### (2) Logistic ⊆ Softmax
-> Logistic Function의 다중 클래스 일반화 -> Softmax
+> Logistic Function의 다중 클래스 일반화 → Softmax
 
 - Logistic Function은 이진 분류($K=2$)인 Softmax과 동치이다:
 $$\text{softmax}(z_1)
@@ -381,7 +381,7 @@ H(y, \hat{y}) &= -y_1 \log \hat{y}_1 - y_2 \log \hat{y}_2 \\
 
 - 반대로 Sigmoid + Cross Entropy 조합은 **볼록 함수**(convex) 이므로 전역 최솟값에 안정적으로 수렴한다.
 
-#### (2) 실습: iris로 "MSE vs BCE" 직접 비교
+#### (2) 실습: iris로 "MSE vs. BCE" 직접 비교
 > 같은 모델(ShallowMLP, §6.4)이라도 **loss가 다르면 푸는 방식이 다르다**.
 
 ```python
@@ -457,7 +457,7 @@ with torch.no_grad():
 		- 결합 시 gradient가 $\hat{y} - y$로 매우 단순
 	3. **확률 분포 간 차이를 자연스럽게 표현**
 		- 분류 문제의 본질과 부합
-	4. **오답에 강한 패널티**
+	4. **오답에 강한 페널티**
 		- 정답 클래스에 낮은 확률(오답 클래스에 높은 확률)을 주었을 때 손실이 급격히 증가
 
 ### 5.3. Categorical Cross Entropy (CCE)
