@@ -1,25 +1,43 @@
 # Archive
 
-Quartz 4 기반 [개인 학습·기술 노트](https://ken-jeong.github.io/wiki/).
+## 소개
+
+[개인 학습·기술 노트](https://ken-jeong.github.io/wiki/)를 Markdown으로 작성하고 웹에 게시합니다.
+
+[시작하기](#시작하기) · [사용 방법](#사용-방법) · [테스트](#테스트) · [관련 문서](#관련-문서)
+
+### 핵심 기능
 
 ![Archive 위키 핵심 기능](docs/assets/key-features.svg)
 
+### 주요 화면
+
 ![노트 그래프 뷰](assets/graph-view.png)
 
-## 로컬 실행
+## 기술 스택
 
-Node.js 22.22.0 이상, npm 10.9.2 이상이 필요합니다.
+Quartz 4를 사용합니다. [package.json](package.json)에 지정된 Node.js 22.22.0 이상, npm 10.9.2 이상이 필요합니다.
 
-`content/`에 노트·홈(`index.md`)을 추가하고 실행한다.
+### 아키텍처
+
+![Archive 위키 아키텍처](docs/assets/architecture.svg)
+
+## 시작하기
+
+### 로컬 실행
+
+`content/`에 노트와 홈 페이지(`index.md`)를 추가하고 저장소 루트에서 실행합니다.
 
 ```bash
 npm ci
 npx quartz build --serve
 ```
 
-배포용 파일은 `npx quartz build`로 `public/`에 생성합니다.
+## 사용 방법
 
-## 노트 동기화
+### 노트 동기화
+
+> 기존 `content/` 내용은 `.gitkeep`을 제외하고 삭제됩니다. 이미지 등 첨부 파일은 별도로 복사해야 합니다.
 
 `copy.sh`의 `SRC`를 Obsidian vault 경로로 설정하고 실행하면 `draft: false`인 Markdown 문서를 가져옵니다.
 
@@ -27,22 +45,32 @@ npx quartz build --serve
 ./copy.sh
 ```
 
-> 기존 `content/` 내용은 `.gitkeep`을 제외하고 삭제됩니다. 이미지 등 첨부 파일은 별도로 복사해야 합니다.
-
-## 주요 파일
+### 주요 파일
 
 - `content/`: 공개할 Markdown 노트
 - `quartz.config.ts`: 사이트 정보, 테마, 플러그인 설정
 - `quartz.layout.ts`: 화면 레이아웃
 - `quartz/styles/custom.scss`: 사용자 정의 스타일
 
-![Archive 위키 아키텍처](docs/assets/architecture.svg)
+### 배포
 
-## 배포
+배포용 파일은 `npx quartz build`로 `public/`에 생성합니다.
+`v4` 브랜치에 푸시하거나 Actions에서 `Deploy to GitHub Pages`를 직접 실행하면 배포됩니다.
+Settings → Pages → Source는 `GitHub Actions`로, `quartz.config.ts`의 `baseUrl`은 `ken-jeong.github.io/wiki`로 설정합니다.
 
-`v4` push 또는 Actions의 `Deploy to GitHub Pages` 수동 실행으로 배포한다.
-Settings → Pages → Source는 `GitHub Actions`, `quartz.config.ts`의 `baseUrl`은 `ken-jeong.github.io/wiki`.
+## 테스트
 
-## 라이선스
+저장소 루트에서 타입과 서식을 검사하고 테스트를 실행합니다.
+
+```bash
+npm run check
+npm test
+```
+
+## 관련 문서
+
+[Quartz 설정](docs/configuration.md) · [빌드](docs/build.md) · [호스팅](docs/hosting.md)
+
+### 라이선스
 
 Quartz 소스 코드는 [MIT License](LICENSE.txt)를 따릅니다. 노트 재배포에는 별도 허가가 필요합니다.
