@@ -8,7 +8,9 @@
 
 ### 핵심 기능
 
-![Archive 위키 핵심 기능](docs/assets/key-features.svg)
+- Obsidian에서 `draft: false`로 표시한 Markdown 노트를 폴더 구조 그대로 가져옵니다.
+- 폴더와 태그를 탐색하거나 검색으로 필요한 노트를 찾습니다.
+- 그래프와 백링크로 연결된 노트를 따라가며 링크 미리보기로 내용을 확인합니다.
 
 ### 주요 화면
 
@@ -20,7 +22,7 @@ Quartz 4를 사용합니다. 로컬과 CI에서는 [Node.js 24.24.0](mise.toml)�
 
 ### 아키텍처
 
-![Archive 위키 아키텍처](docs/assets/architecture.svg)
+Quartz가 Markdown 노트를 정적 사이트로 빌드하고 GitHub Actions가 GitHub Pages에 게시합니다. [노트 동기화와 배포 구조](docs/archive.md)
 
 ## 시작하기
 

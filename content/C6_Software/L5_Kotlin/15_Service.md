@@ -65,7 +65,7 @@ next:
 기본적으로 프로세스 간 메모리 접근은 불가능하다.
 
 **AIDL**(Android Interface Definition Language)
-- [[IPC]]를 위한 방식이다.
+- [[05_파이프 IPC|IPC]]를 위한 방식이다.
 
 구현
 - 제공 앱·이용 앱 모두 `build.gradle.kts`에 `buildFeatures { aidl = true }`를 설정해야 한다.

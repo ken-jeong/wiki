@@ -1,17 +1,12 @@
 ---
-aliases:
+aliases: []
 type:
-  - Ontology
-tags:
-  - Networks
+  - Research
+tags: []
 draft: false
-up:
-  - "[[API]]"
+date:
 prev:
-  - "[[REST API]]"
-same:
 next:
-down:
 ---
 **GraphQL** (그래프QL)
 - 페이스북(현 Meta)에서 2012년에 개발하고 2015년에 오픈 소스로 공개한 API를 위한 데이터 쿼리 언어(Query Language)이자, 이를 실행하는 런타임이다.

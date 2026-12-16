@@ -185,7 +185,17 @@ $$\hat{Y} = \hat{f}(X) = \hat{w}_1 X + \hat{w}_0$$
 	- 정확한 직선이 없으니 $Y=\hat{f}(X)+e=\hat{w}_1X+\hat{w}_0+e$ 또는 $Y≈\hat{f}(X)=\hat{w}_1X+\hat{w}_0$를 사용
 
 ### 4.2. 손실 함수
-[[손실 함수]]
+- **손실 함수**(Loss Function)
+	- 단일 데이터 포인트(예: 데이터 하나)에 대해 ==모델의 예측값($\hat{y}$)과 실제 정답($y$)이 얼마나 다른지를 나타내는 함수==
+	- *즉 오차(Error) 또는 잔차(Residual)를 정량화한 것*
+- **비용 함수**(Cost Function)
+	- 전체 학습 데이터세트(전체 배치)에 대한 손실 함수들의 **평균값**
+	- 회귀 모델에서의 예:
+		- Loss Function: Squared Error $e_n = (y - \hat{y})^2$
+		- Cost Function: Mean Squared Error $L = \dfrac{1}{N}\sum_{n=1}^{N}(y^{(n)} - \hat{y}^{(n)})^2$ (*cf. 첨점이 없고 페널티 효과가 있는 MSE가 선호된다.*)
+- **목적 함수**(Objective Function)
+	- 최적화 과정에서 **최대화 또는 최소화하고자 하는 모든 함수**를 통칭하는 가장 넓은 범위의 용어
+	- *실무적인 관점에서는 이 용어들을 명확히 구분하지 않고 혼용해서 사용하는 경우가 많다.*
 
 ### 4.3. 최적화(Optimization)
 - **최적화**(Optimization)

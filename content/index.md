@@ -5,7 +5,7 @@ type:
   - Index
 tags: []
 draft: false
-date: 2026-12-15
+date: 2026-12-16
 prev:
 next:
 ---
@@ -26,9 +26,9 @@ next:
 
 > [!note]- PARA
 > 자료의 활용 상태에 따른 분류
-> - **P1_Projects** — 목표와 완료 시점이 있는 현재 프로젝트
-> - **P2_Research** — 지속적으로 탐구·정리하는 연구, 세미나 및 참고 자료
-> - **P3_Archives** — 완료되었거나 현재 사용하지 않는 보관 자료(외부 공개 강의·독서·대학 기록)
+> - [[P1_Projects/index.base|P1_Projects]] — 목표와 완료 시점이 있는 현재 프로젝트
+> - [[P2_Research/index.base|P2_Research]] — 지속적으로 탐구·정리하는 연구, 세미나 및 참고 자료
+> - [[P3_Archives/index.base|P3_Archives]] — 완료되었거나 현재 사용하지 않는 보관 자료(외부 공개 강의·독서·대학 기록)
 
 > [!note]- Schema
 > 볼트 구조, 노트 규약, 에이전트 운영 워크플로 (비공개)
