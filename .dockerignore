@@ -1,0 +1,6 @@
+node_modules
+**/.quartz-cache
+public
+prof
+.git
+*.log

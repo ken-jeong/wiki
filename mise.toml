@@ -1,2 +1,26 @@
 [tools]
-node = "24"
+node = "24.24.0"
+pnpm = "12"
+
+[tasks.setup]
+run = "pnpm install --frozen-lockfile"
+
+[tasks.dev]
+run = "pnpm run quartz build --serve"
+
+[tasks.build]
+run = "pnpm run quartz build"
+
+[tasks.lint]
+description = "타입 및 문서 포맷 검사"
+run = "pnpm run check"
+
+[tasks.typecheck]
+run = "pnpm exec tsc --noEmit --incremental false"
+
+[tasks.test]
+run = "pnpm test"
+
+[tasks.check]
+description = "기본 검사"
+run = [{ task = "typecheck" }, { task = "test" }]

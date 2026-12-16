@@ -6,18 +6,18 @@ Quartz is a fast, batteries-included static-site generator that transforms Markd
 
 ## 🪴 Get Started
 
-Quartz requires **at least [Node](https://nodejs.org/) v22** and `npm` v10.9.2 to function correctly. Ensure you have this installed on your machine before continuing.
+Use **[Node.js](https://nodejs.org/) v24.24.0** and `pnpm` v12.29.0 to match the project’s build environment.
 
 Then, in your terminal of choice, enter the following commands line by line:
 
 ```shell
-git clone https://github.com/jackyzha0/quartz.git
-cd quartz
-npm i
-npx quartz create
+git clone https://github.com/ken-jeong/wiki.git
+cd wiki
+pnpm install --frozen-lockfile
+pnpm run quartz build --serve
 ```
 
-This will guide you through initializing your Quartz with content. Once you've done so, see how to:
+This previews the notes already in `content/`. Use `pnpm run quartz create` only when initializing a new site. To customize your site, see how to:
 
 1. [[authoring content|Writing content]] in Quartz
 2. [[configuration|Configure]] Quartz's behaviour
