@@ -1,17 +1,12 @@
 ---
-aliases:
+aliases: []
 type:
-  - Ontology
-tags:
-  - Networks
+  - Research
+tags: []
 draft: false
-up:
+date:
 prev:
-same:
 next:
-down:
-  - "[[REST API]]"
-  - "[[GraphQL]]"
 ---
 서로 다른 애플리케이션 프로그램들이
 정해진 약속(규격)에 따라

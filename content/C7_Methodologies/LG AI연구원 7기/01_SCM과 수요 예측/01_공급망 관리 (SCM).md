@@ -48,7 +48,7 @@ next:
 	- Logistics 1.0(기계화)
 	- → 2.0(표준화/컨테이너)
 	- → 3.0(시스템화/IT)
-	- → **Logistics 4.0** (AI, [[IoT]], 자동화 등 스마트 물류)
+	- → **Logistics 4.0** (AI, IoT, 자동화 등 스마트 물류)
 
 ## 3. 공급망 구성 요소
 공급망 성과는 **효율성**(Efficiency)과 **대응성**(Responsiveness) 사이의 트레이드오프(Trade-off)를 조절하는 6가지 요인에 의해 결정된다.

@@ -23,7 +23,7 @@ next:
 - 우선순위 등의 특정 정책에 맞게 자원을 할당
 
 **통신 및 생성 지원**
-- [[IPC]]와 사용자 프로세스 생성을 지원하여
+- [[05_파이프 IPC|IPC]]와 사용자 프로세스 생성을 지원하여
 - 응용 프로그램의 구조화를 도움
 
 ## 1. 프로세스란?
@@ -128,7 +128,85 @@ graph TB
 	4. **프로세스 테이블**: 프로세스 위치 및 PCB 속성 정보
 
 ### 3.2. 프로세스 메모리 레이아웃
-[[프로세스 메모리 레이아웃]]
+운영 체제가 실행 중인 프로그램(프로세스)에게 가상 메모리를 할당할 때 논리적으로 구분해 놓은 구조다.
+
+> 프로그램 → 메모리: 프로세스 이미지 (낮은 주소에서 높은 주소 순서)
+
+| 영역 | 저장 내용 | 할당 시기 | 해제 시기 |
+| :---: | :---: | :---: | :---: |
+| **코드 영역** | 프로그램의 읽기 전용 기계어 명령어 | 프로그램 시작 | 프로그램 종료 |
+| **데이터 영역** | 전역 변수, 정적 변수 | 프로그램 시작 | 프로그램 종료 |
+| **힙 영역** | 동적 할당 변수 | 런타임 | 런타임 |
+| *Free Area* | *사용 가능한 여유 메모리 공간* | *-* | *-* |
+| **스택 영역** | 지역 변수, 매개변수, 반환 값 등 | 함수 호출 | 함수 종료 |
+| **커널 영역** | PCB(PID, 프로세스 상태, CPU 레지스터, PC 등) | 프로세스 생성 | 프로세스 종료 |
+
+#### (1) 코드 영역 (텍스트 영역)
+- 실행할 프로그램의 기계어 명령어(코드)가 저장된다.
+- 실행 중 내용이 바뀌면 안 되므로 읽기 전용(Read-Only)으로 설정되며, 여러 프로세스가 같은 프로그램을 실행할 때 메모리 절약을 위해 공유(Share)하기도 한다.
+
+#### (2) 데이터 영역
+전역(Global) 변수와 정적(Static) 변수가 저장되며, 초기화 여부에 따라 나뉜다.
+- **데이터 세그먼트**: 초깃값이 있는 전역·정적 변수(`int a = 10;`, `static int count = 1;`). 읽기/쓰기 가능.
+- **BSS 세그먼트**(Block Started by Symbol): 초기화되지 않았거나 `0`으로 초기화된 전역·정적 변수(`int b;`, `static int count = 0;`). 실행 시 OS가 자동으로 `0`으로 초기화하므로 실행 파일 용량을 줄일 수 있다.
+
+#### (3) 힙 영역
+- 런타임(Runtime)에 **동적으로 할당**하고 해제하는 영역이다(`malloc()`/`free()`, `new`/`delete`, 객체 생성 등).
+- 낮은 주소에서 높은 주소 방향으로 자라며, 해제하지 않으면 메모리 누수(Memory Leak)가, 과도하게 할당하면 **Heap Overflow**(OOM)가 발생한다.
+
+#### (4) 스택 영역
+- **함수 호출** 시 생성되는 스택 프레임이 저장되는 후입선출(LIFO) 영역이다. 높은 주소에서 낮은 주소 방향으로 자라며 힙보다 빠르다.
+- ==유저 스택 프레임== 구성: ① **지역 변수**(Local Variable) ② **이전 프레임 포인터**(Saved Base Pointer) ③ **복귀 주소**(Return Address) ④ **인자**(Argument)
+- 공간을 초과해 영역을 침범하면 **Stack Overflow**가 발생한다.
+
+#### (5) 커널 영역
+- **커널 코드**: 스케줄러, 메모리 관리자(페이징 등), 파일 시스템, 네트워크 프로토콜 스택 등 OS 핵심 코드
+- **커널 데이터**: **PCB**(Linux `task_struct`), 가상→물리 주소 변환용 페이지 테이블(Page Table)
+- **커널 스택**: 시스템 콜 등으로 커널 모드에 진입했을 때 사용하는 프로세스/스레드별 전용 스택(유저 모드 복귀 주소·스택 포인터 저장)
+- **디바이스 드라이버**: 하드웨어를 직접 제어하는 코드
+
+#### 주소 확인 실습
+```c
+// gcc mem_layout.c -o mem_layout
+#include <stdio.h>
+#include <stdlib.h>
+
+int glob1, glob2;
+
+void func2() {
+    int a, b;
+    printf("func2 local : %p, %p\n", (void*)&a, (void*)&b);
+}
+
+void func1() {
+    int a, b;
+    func2();
+    printf("func1 local : %p, %p\n", (void*)&a, (void*)&b);
+}
+
+int main(void) {
+    int a, b;
+    void *heap = malloc(16);
+
+    printf("functions   : %p, %p, %p\n", (void*)func2, (void*)func1, (void*)main);
+    printf("global      : %p, %p\n", (void*)&glob1, (void*)&glob2);
+    printf("dynamic     : %p\n", heap);
+    func1();
+    printf("main local  : %p, %p\n", (void*)&a, (void*)&b);
+
+    free(heap);
+    return 0;
+}
+```
+
+```sh
+functions   : 0x5ec316a8b1a9, 0x5ec316a8b1fa, 0x5ec316a8b255
+global      : 0x5ec316a8e014, 0x5ec316a8e018
+dynamic     : 0x5ec31eb9e2a0
+func2 local : 0x7ffccd035f90, 0x7ffccd035f94
+func1 local : 0x7ffccd035fb0, 0x7ffccd035fb4
+main local  : 0x7ffccd035fd8, 0x7ffccd035fdc
+```
 
 ### 3.3. PCB
 OS가 관리하는 핵심 자료 구조로 다음을 포함한다.

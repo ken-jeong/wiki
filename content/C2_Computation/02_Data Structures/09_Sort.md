@@ -75,6 +75,8 @@ void selection_sort(int arr[], int n) {
 ```
 
 #### (2) 삽입 정렬
+- 심화 분석: [[01_Overview & Insertion & Merge#2. Insertion Sort|Insertion Sort]]
+
 ![](https://velog.velcdn.com/images/ajm0718/post/3f3ddab5-1c38-4131-8015-ad44f79c7bae/image.gif)
 - **step**: 2 to n
 - **min_comp**: 1
@@ -111,6 +113,8 @@ void bubble_sort(int arr[], int n) {
 
 ### 2.2. $O(n\log{n})$
 #### (1) 병합 정렬(merge)
+- 심화 분석: [[01_Overview & Insertion & Merge#5. Merge Sort|Merge Sort]]
+
 ![](https://velog.velcdn.com/images/ajm0718/post/ff3054db-5bfb-4358-a7a3-26d29c3f438d/image.gif)
 - **분할 정복**(divide and conquer)
 	- **분할**: 분할 비용 $n-1$
@@ -143,6 +147,8 @@ void merge(int arr[], int l, int m, int r) {
 ```
 
 #### (2) 퀵 정렬(quick)
+- 심화 분석: [[04_Quick Sort|Quick Sort]]
+
 ![](https://velog.velcdn.com/images/ajm0718/post/6c872e7e-147e-438e-8466-199431f0c8b5/image.gif)
 ![](https://learn.digilabdte.com/uploads/images/gallery/2025-09/quick-sort-hoare.gif)
 
@@ -201,12 +207,16 @@ int partition(int arr[], int low, int high) {
 	- 비교를 전혀 하지 않고 **선형 시간**에 정렬하는 알고리즘(Sorting in Linear Time)
 
 ### 3.1. 계수 정렬
+- 심화 분석: [[05_Counting & Radix Sort#2. Counting Sort|Counting Sort]]
+
 ![|300](https://media1.tenor.com/m/zswbYsLbYqEAAAAd/counting-sort.gif)
 
 - **계수 정렬**(Counting Sort)
 	- 데이터의 값을 직접 비교하지 않고, **각 값이 몇 개 등장했는지 횟수를 세어** 정렬하는 방식
 
 ### 3.2. 기수 정렬
+- 심화 분석: [[05_Counting & Radix Sort#3. Radix Sort|Radix Sort]]
+
 ![|300](https://upload.wikimedia.org/wikipedia/commons/0/04/基数排序.gif)
 
 - **기수 정렬**(Radix Sort)
