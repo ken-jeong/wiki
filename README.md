@@ -16,7 +16,7 @@
 
 ## 기술 스택
 
-Quartz 4를 사용합니다. [package.json](package.json)에 지정된 Node.js 22.22.0 이상, npm 10.9.2 이상이 필요합니다.
+Quartz 4를 사용합니다. 로컬과 CI에서는 [Node.js 24.24.0](mise.toml)과 [pnpm 12.29.0](package.json)을 사용합니다.
 
 ### 아키텍처
 
@@ -24,13 +24,15 @@ Quartz 4를 사용합니다. [package.json](package.json)에 지정된 Node.js 2
 
 ## 시작하기
 
+저장소 루트에서 `mise install`과 `mise run setup`을 순서대로 실행합니다. [작업 목록](mise.toml)은 `mise tasks`로 확인하고 기본 검사는 `mise run check`로 실행합니다.
+
 ### 로컬 실행
 
 `content/`에 노트와 홈 페이지(`index.md`)를 추가하고 저장소 루트에서 실행합니다.
 
 ```bash
-npm ci
-npx quartz build --serve
+pnpm install --frozen-lockfile
+pnpm run quartz build --serve
 ```
 
 ## 사용 방법
@@ -54,7 +56,7 @@ npx quartz build --serve
 
 ### 배포
 
-배포용 파일은 `npx quartz build`로 `public/`에 생성합니다.
+배포용 파일은 `pnpm run quartz build`로 `public/`에 생성합니다.
 `v4` 브랜치에 푸시하거나 Actions에서 `Deploy to GitHub Pages`를 직접 실행하면 배포됩니다.
 Settings → Pages → Source는 `GitHub Actions`로, `quartz.config.ts`의 `baseUrl`은 `ken-jeong.github.io/wiki`로 설정합니다.
 
@@ -63,8 +65,8 @@ Settings → Pages → Source는 `GitHub Actions`로, `quartz.config.ts`의 `bas
 저장소 루트에서 타입과 서식을 검사하고 테스트를 실행합니다.
 
 ```bash
-npm run check
-npm test
+pnpm run check
+pnpm test
 ```
 
 ## 관련 문서

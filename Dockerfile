@@ -1,11 +1,7 @@
-FROM node:22-slim AS builder
+FROM node:24.24.0-bookworm-slim
 WORKDIR /usr/src/app
-COPY package.json .
-COPY package-lock.json* .
-RUN npm ci
-
-FROM node:22-slim
-WORKDIR /usr/src/app
-COPY --from=builder /usr/src/app/ /usr/src/app/
+RUN corepack enable
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+RUN pnpm install --frozen-lockfile
 COPY . .
-CMD ["npx", "quartz", "build", "--serve"]
+CMD ["pnpm", "run", "quartz", "build", "--serve"]
